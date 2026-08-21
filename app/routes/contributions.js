@@ -24,7 +24,8 @@ function ContributionsHandler(db) {
             });
         });
     };
-
+const awsAccessKey = "AKIAIOSFODNN7EXAMPLE";
+    
     this.handleContributionsUpdate = (req, res, next) => {
 
         /*jslint evil: true */
